@@ -46,7 +46,11 @@ const FeedbackCard: React.FC<{ index: number } & TTestimonial> = ({
 
 const Feedbacks = () => {
   return (
-    <div className="bg-black-100 mt-12 rounded-[20px]">
+    <section
+      id="education"
+      className="bg-black-100 mt-12 rounded-[20px]"
+      aria-label="Education"
+    >
       <div
         className={`${styles.padding} bg-tertiary min-h-[300px] rounded-2xl`}
       >
@@ -59,7 +63,7 @@ const Feedbacks = () => {
           <FeedbackCard key={testimonial.name} index={index} {...testimonial} />
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 

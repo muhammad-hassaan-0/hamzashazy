@@ -15,23 +15,16 @@ import {
   javascript,
   typescript,
   html,
-  css,
   reactjs,
-  redux,
   tailwind,
   nodejs,
   mongodb,
   git,
   figma,
   docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
   carrent,
   jobit,
   tripguide,
-  threejs,
 } from "../assets";
 
 export const navLinks: TNavLink[] = [
@@ -41,7 +34,19 @@ export const navLinks: TNavLink[] = [
   },
   {
     id: "work",
-    title: "Work",
+    title: "Experience",
+  },
+  {
+    id: "projects",
+    title: "Projects",
+  },
+  {
+    id: "tech",
+    title: "Skills",
+  },
+  {
+    id: "education",
+    title: "Education",
   },
   {
     id: "contact",
@@ -51,31 +56,51 @@ export const navLinks: TNavLink[] = [
 
 const services: TService[] = [
   {
-    title: "Web Developer",
+    title: "MERN Stack Developer",
     icon: web,
   },
   {
-    title: "React Native Developer",
-    icon: mobile,
-  },
-  {
-    title: "Backend Developer",
+    title: "Backend APIs & Integrations",
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "Frontend Interfaces",
+    icon: mobile,
+  },
+  {
+    title: "Automation & Workflows",
     icon: creator,
   },
 ];
 
 const technologies: TTechnology[] = [
   {
-    name: "HTML 5",
-    icon: html,
+    name: "React.js",
+    icon: reactjs,
   },
   {
-    name: "CSS 3",
-    icon: css,
+    name: "Next.js",
+    icon: reactjs,
+  },
+  {
+    name: "Node.js",
+    icon: nodejs,
+  },
+  {
+    name: "Express.js",
+    icon: nodejs,
+  },
+  {
+    name: "MongoDB & Atlas",
+    icon: mongodb,
+  },
+  {
+    name: "Tailwind CSS",
+    icon: tailwind,
+  },
+  {
+    name: "HTML & CSS",
+    icon: html,
   },
   {
     name: "JavaScript",
@@ -86,188 +111,128 @@ const technologies: TTechnology[] = [
     icon: typescript,
   },
   {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
+    name: "Git & GitHub",
     icon: git,
   },
   {
-    name: "figma",
+    name: "Firebase",
     icon: figma,
   },
   {
-    name: "docker",
+    name: "Docker",
     icon: docker,
   },
 ];
 
 const experiences: TExperience[] = [
   {
-    title: "React.js Developer",
-    companyName: "Starbucks",
-    icon: starbucks,
+    title: "MERN Stack Development Intern",
+    companyName: "ODL",
+    icon: "",
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "June 2025 – September 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developed and maintained server-side applications using Node.js and Express.js.",
+      "Designed and implemented RESTful APIs for client-server communication.",
+      "Worked with MongoDB for database design and management.",
+      "Collaborated with the frontend team to integrate user-facing elements.",
     ],
   },
   {
-    title: "React Native Developer",
-    companyName: "Tesla",
-    icon: tesla,
+    title: "Project Management Intern",
+    companyName: "Mark Mates",
+    icon: "",
     iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    date: "Jan 2025 – May 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Web Developer",
-    companyName: "Shopify",
-    icon: shopify,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Full stack Developer",
-    companyName: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Assisted in planning and executing project timelines.",
+      "Coordinated with cross-functional teams to ensure project milestones were met.",
+      "Prepared project status reports and documentation.",
+      "Utilized project management tools to track progress and resource allocation.",
     ],
   },
 ];
 
 const testimonials: TTestimonial[] = [
   {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
+    testimonial: "BS Computer Science",
+    name: "National Skills University",
+    designation: "Sep 2022 – June 2026 (Expected)",
+    company: "Islamabad, PK",
+    image: "https://randomuser.me/api/portraits/men/32.jpg",
   },
   {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
+    testimonial: "FSC Pre Engineering",
+    name: "IMCB G-10/4",
+    designation: "Aug 2020 – May 2022",
+    company: "Islamabad, PK",
+    image: "https://randomuser.me/api/portraits/women/44.jpg",
   },
 ];
 
 const projects: TProject[] = [
   {
-    name: "Car Rent",
+    name: "Campus Management System — Super Admin & Campus Admin Panel",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "A unified admin panel where Super Admins manage multiple campuses, administrators, and global settings, while Campus Admins handle students, faculty, courses, and daily campus operations.",
     tags: [
       {
-        name: "react",
+        name: "MERN",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "RBAC",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "Tailwind",
         color: "pink-text-gradient",
       },
     ],
     image: carrent,
-    sourceCodeLink: "https://github.com/",
+    sourceCodeLink: "https://github.com/hamza-shahzad/campus-management-system",
   },
   {
-    name: "Job IT",
+    name: "ZaraiSense — Smart AgriTech Platform (In Progress)",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "An AI-powered AgriTech platform built with Firebase, helping farmers monitor crop health, optimize irrigation, and receive localized advisory through field agents and intelligent workflows.",
     tags: [
       {
-        name: "react",
+        name: "Firebase",
         color: "blue-text-gradient",
       },
       {
-        name: "restapi",
+        name: "Next.js",
         color: "green-text-gradient",
       },
       {
-        name: "scss",
+        name: "Tailwind",
         color: "pink-text-gradient",
       },
     ],
     image: jobit,
-    sourceCodeLink: "https://github.com/",
+    sourceCodeLink: "https://github.com/hamza-shahzad/zaraisense",
   },
   {
-    name: "Trip Guide",
+    name: "Anonymous Messaging Platform",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "A web application that allows users to send and receive anonymous messages, fostering open and honest communication.",
     tags: [
       {
-        name: "nextjs",
+        name: "MERN Stack",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "JWT",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "Tailwind",
         color: "pink-text-gradient",
       },
     ],
     image: tripguide,
-    sourceCodeLink: "https://github.com/",
+    sourceCodeLink: "https://github.com/hamza-shahzad/anonymous-messaging",
   },
 ];
 
